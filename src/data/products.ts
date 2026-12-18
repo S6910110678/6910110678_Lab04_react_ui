@@ -1,0 +1,68 @@
+import type { Product } from '../types/product'
+
+export const products: Product[] = [
+  {
+    id: 1,
+    name: 'RTX 4090',
+    category: 'Graphics Card',
+    price: 1599.99,
+    stock: 4,
+    isActive: true,
+  },
+  {
+    id: 2,
+    name: 'Logitech G502',
+    category: 'Mouse',
+    price: 59.99,
+    stock: 0,
+    isActive: false,
+  },
+  {
+    id: 3,
+    name: 'Lenovo Legion 5 Pro',
+    category: 'Laptop',
+    price: 1499.99,
+    stock: 8,
+    isActive: true,
+  },
+  {
+    id: 4,
+    name: 'RTX 5090',
+    category: 'Graphics Card',
+    price: 1999.99,
+    stock: 0,
+    isActive: true,
+  },
+  {
+    id: 5,
+    name: 'Logitech G Pro',
+    category: 'Mouse',
+    price: 129.99,
+    stock: 15,
+    isActive: false,
+  },
+  {
+    id: 6,
+    name: 'Lenovo Legion 7',
+    category: 'Laptop',
+    price: 1899.99,
+    stock: 3,
+    isActive: true,
+  },
+  {
+    id: 7,
+    name: 'Lenovo Legion 5',
+    category: 'Laptop',
+    price: 1199.99,
+    stock: 12,
+    isActive: true,
+  },
+  {
+    id: 8,
+    name: 'RTX 5060',
+    category: 'Graphics Card',
+    price: 399.99,
+    stock: 2,
+    isActive: false,
+  },
+];
